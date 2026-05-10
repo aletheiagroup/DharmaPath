@@ -1,0 +1,25 @@
+{
+  "name": "dharmapath",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "./app",
+    "./backend",
+    "./shared"
+  ],
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "type-check": "turbo run type-check",
+    "backend:dev": "turbo run dev --filter=backend",
+    "app:dev": "turbo run dev --filter=app"
+  },
+  "devDependencies": {
+    "turbo": "^2.3.3",
+    "typescript": "^5.4.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
